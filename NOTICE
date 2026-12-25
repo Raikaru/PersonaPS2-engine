@@ -1,0 +1,36 @@
+PersonaPS2-engine: the platform code that Orpheus (Persona 3 FES) and Izanagi (Persona 4) share.
+
+MIT (LICENSE): everything not listed below. Copyright (c) 2026 Izanagi contributors; four files are copyright 2026 Raikaru (REUSE.toml).
+
+No licence for reconstructed code (LICENSES/LicenseRef-reconstructed.txt): code translated from the retail executables, from their statically linked
+middleware or from their runtime libraries is not the contributors' to license. In this repository:
+
+  src/cri/acsfdr_hooks.c
+  src/cri/adx_ac3_retail.c
+  src/cri/adxi_rpc.h
+  src/cri/cri_mem.h
+  src/cri/cvfs_port.c
+  src/platform/cri_asm_callees.c
+  src/platform/ee_decimal.c
+  src/platform/ee_dlibm.c
+  src/platform/ee_dtoa.c
+  src/platform/ee_libm.c
+  src/platform/ee_scanf.c
+  src/platform/ee_strtod.c
+  src/platform/ps2_fpbit.c
+  src/platform/rw_device_handle.c
+  src/platform/rw_frame_register.c
+  src/platform/rw_freelist_thunks.c
+  src/platform/rw_image_stream.c
+  src/platform/rw_normalize2.c
+  src/platform/rw_normalize3.c
+  src/platform/rw_p2_stalac.c
+  src/platform/rw_rtanim.c
+  src/platform/rw_rtanim_record.c
+  src/platform/rw_skin_callees.c
+  src/platform/rw_skytran.c
+
+fdlibm (Sun Microsystems), LICENSES/fdlibm-Sun.txt: the libm cores that src/platform/ee_libm.c and ee_dlibm.c translate.
+newlib (University of California, Berkeley; AT&T): the notices in src/platform/ee_scanf.c, ee_strtod.c, ee_dtoa.c and ee_decimal.c.
+
+No game data is included.
